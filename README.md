@@ -1,5 +1,3 @@
-# Bloom-Cafe
-A Coffee shop in Faisalabad named "Bloom" that feels like a peaceful Garden. Serves Coffee and Freshly Baked Goods while supporting ethical growers.
 # BLOOM Coffee Shop Website
 
 **Tagline:** *Where Every Cup Awakens*
@@ -8,6 +6,7 @@ A multi-page static website for BLOOM, a specialty coffee shop in Faisalabad, bu
 
 ## Group Members
 | Name | Roll Number |
+|------|-------------|
 | Member 1: Muhammad Sami Ul Haq | 26F-0628 |
 | Member 2: Daniyal Raheel | 26F-0619 |
 | Member 3: Huzaifa Maqsood | 26F-6504 |
